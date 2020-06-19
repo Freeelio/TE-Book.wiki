@@ -31,7 +31,7 @@ For all the players:
 
 We will also have **a Launch Quest**, announced in October/November just before the printing press goes booooooooooooooooks.
 
-## SourceCred: Accounting for & rewarding Value Creation
+## SourceCred: Accounting for & Rewarding Value Creation
 
 Through the above bounties and quests you earn, what is called [Cred](https://sourcecred.io/docs/concepts/cred). Some of these, especially the Quests should definitely count towards building [TE Cred](https://github.com/TokenEngineeringCommunity/AraCred), e.g. when you have conquered the Modeling Quest (we have not yet fine-tuned any weights for TE Creds, the experiment with the book is part of that tuning exercise). Whilst Cred you earn for editing, design and layout, are certainly important for any followup book projects. Now, that Cred is for ever yours, across time and space, and tied to a specific value creation. 
 
