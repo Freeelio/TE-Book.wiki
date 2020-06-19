@@ -61,5 +61,5 @@ A curated collection is more useful to give new token engineers guidance than ha
 # Don't Panic 
 Before contributing also check where your contribution is best placed, if in doubt, you can always drop by [the channel](https://discord.gg/gK9Swhp) and share your idea to get some feedback or direction. The process outlined here,cryptoeconomics of it, is an experimentation for the TE community, for gaining experience with valuing and rewarding open source contributions, minting a community currency on an Augmented Bonding Curve that will sustain creation and maintenance of TE commons. Enjoy the ride!
 
-By contributing you are consenting to this experiment. It might implode (e.g. crowd = 1) or explode (e.g. O'Reilly of Web3)
+By making any kind of contribution you are consenting to this experiment. It might implode (e.g. crowd = 1) or explode (e.g. O'Reilly of Web3)
 > _"We’re building the roads, the car, figuring out how to drive and hand out driver’s licences. All at the same time.”_ [@sebnem](https://twitter.com/sebnem)
