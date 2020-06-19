@@ -1,1 +1,5 @@
-Welcome to the TE-Book wiki!
+Welcome to the "[A Hitchhiker's Guide to Token Engineering](http://tokengenie.org/)" wiki!
+
+This wiki is mainly about the process of crowdsourcing and -funding the first book on Token Engineering: It focuses on explaining the structure for your contributions, and how [SourceCred](https://sourcecred.io/) helps accounting for the value created and minting of a social currency that helps representing the value accrual and coordination of open source collaborations.
+
+Most probably this is also the place where we will explain and update the token model that builds on a synthesis of SourceCred and [Commons Stack’s Augmented Bonding Curve](https://commonsstack.org/abc). We assume you already had a look and know about the [content of the book](https://github.com/Freeelio/TE-Book/blob/master/Annotated-ToC.md), and are now curious what output/outcome is aimed for, what is the process, and how you can contribute to it.
