@@ -1,4 +1,4 @@
-_Don't start here if you don't "know where your towel is" :) Please read the "Towel sections" of this wiki first, then this will make more sense. And you can always drop by the #te-book channel in the Token Engineering Discord._
+_Don't start here if you don't "know where your towel is" :) Please read the "Towel sections" of this wiki first, then this will make more sense. And you can always drop by the [#te-book channel](https://discord.gg/gK9Swhp) in the Token Engineering Discord._
 
 ## Bounties and Quests
 
@@ -27,7 +27,7 @@ The following are explained in more detail [here](https://github.com/Freeelio/TE
 For all the players:
 * Le Grand Jeu adaptation & play!
 
-**Legal Engineering Quest** can we figure out a “TE Commons Licence" and accompanying codification? Here are some keywords: Cred for open source contributions, conditional commercialization (commons based peer production with commercial use and donation back to Reserve), Augmented Bonding Curve (Reserve + Funding Pool)  for minting TWL --> see https://github.com/Freeelio/TE-Book/wiki/Contributions-and-SourceCred#Cred-&-TWL).
+**Legal Engineering Quest** can we figure out a “TE Commons Licence" and accompanying codification? Here are some keywords: Cred for open source contributions, conditional commercialization (commons based peer production with commercial use and donation back to Reserve), Augmented Bonding Curve (Reserve + Funding Pool)  for minting [TWL](https://github.com/Freeelio/TE-Book/wiki/Contributions-and-SourceCred#cred--twl)).
 
 We will also have **a Launch Quest**, announced in October/November just before the printing press goes booooooooooooooooks.
 
